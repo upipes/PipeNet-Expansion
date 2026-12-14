@@ -1,0 +1,48 @@
+{
+    "dataset": "real_world",
+    "display_name": "GPR-SAM",
+    "model": "gpt-6-luna",
+    "observable_info": {
+        "surface_type": "Cement concrete and asphalt urban arterial roads",
+        "climate_and_environment": "Operational municipal road network with stiff cement/asphalt surface slabs over layered roadbed materials and variable subgrade compaction",
+        "radar_setup": "GSSI ground penetrating radar system equipped with a 200 MHz low-frequency antenna favoring deeper penetration and broader spatial footprint",
+        "processing_notes": "Real-world field B-scan acquisitions with 200 MHz wavelength resolution and pronounced pavement-base contrast"
+    },
+    "subsurface_condition_inference": {
+        "soil_composition": "Likely engineered roadbed materials include compacted crushed stone or gravel, sand, and locally finer-grained soil in the subgrade, with variable aggregate size and compaction. These materials are heterogeneous; their effective relative permittivity plausibly ranges from about 3–8 when relatively dry to roughly 8–15 or higher when wetter or finer-grained. These are broad plausible ranges, not site measurements.",
+        "water_content_and_conductivity": "Concrete and asphalt seal much of the surface, limiting direct infiltration through intact pavement. Moisture can nevertheless enter through cracks, joints, edges, and drainage pathways, producing localized variation in the base and subgrade. Coarse, well-drained aggregate may remain relatively dry, while fines or poorly drained zones retain more water. Bulk electrical conductivity is therefore likely spatially variable and generally modest in clean, unsaturated granular material, but can increase in wetter, fine-grained, or more ion-rich zones; no quantitative conductivity is established by the supplied metadata.",
+        "layer_structure": "A plausible sequence is a cement-concrete slab or asphalt pavement over one or more compacted aggregate base/subbase layers, then a more variable soil subgrade. Interfaces may occur from near the pavement underside to depths of several decimeters or more, but their depths and continuity cannot be determined from the metadata alone. Contrasts in material, compaction, moisture, and dielectric permittivity can produce pronounced reflections at pavement-base and deeper layer boundaries. The 200 MHz antenna favors deeper investigation and broader features, with less ability to resolve thin layers than higher-frequency antennas.",
+        "causal_reasoning_chain": [
+            "Urban arterial surfaces are described as concrete or asphalt slabs, so a relatively stiff, low-permeability pavement layer is plausible.",
+            "Pavement sealing restricts infiltration across intact areas; cracks, joints, edges, and drainage conditions allow localized water entry and uneven moisture beneath the surface.",
+            "Road construction commonly places compacted granular base and subbase materials over subgrade; aggregate-size variation, fines, and compaction differences create lateral and vertical heterogeneity.",
+            "Moisture and material variation change effective dielectric permittivity and conductivity, generating radar contrasts at pavement-base and subsurface interfaces; the reported pronounced pavement-base contrast is consistent with such a boundary but does not uniquely identify its cause.",
+            "A 200 MHz antenna trades fine vertical resolution for greater penetration and a broader footprint, so deeper, laterally averaged structure is more plausible to observe than very thin individual layers."
+        ]
+    },
+    "uncertainty_calibration": {
+        "observed_conditions": [
+            "The surveyed surfaces are cement concrete and asphalt urban arterial roads.",
+            "The described environment is an operational municipal road network with stiff pavement slabs over layered roadbed materials and variable subgrade compaction.",
+            "The radar is a GSSI system equipped with a 200 MHz low-frequency antenna.",
+            "The acquisitions are real-world field B-scans, and the supplied processing notes report pronounced pavement-base contrast.",
+            "The supplied metadata does not include site-specific dielectric measurements, conductivity, moisture, layer depths, or calibrated wave velocity."
+        ],
+        "conditional_subsurface_states": [
+            "The roadbed likely includes compacted crushed stone or gravel and sand over a more variable subgrade; local finer-grained material is possible but not confirmed.",
+            "Effective relative permittivity could plausibly be about 3–8 in relatively dry granular material and roughly 8–15 or higher in wetter or finer-grained zones; these are broad estimates, not site measurements.",
+            "Moisture beneath intact pavement may often be limited by surface sealing, but moisture could vary locally near cracks, joints, edges, drainage pathways, and poorly drained or fine-rich zones.",
+            "Conductivity is likely spatially variable and may be modest in clean, unsaturated aggregate, but could be higher in wetter, finer-grained, or more ion-rich material; no quantitative value is established.",
+            "One or more aggregate base or subbase layers over soil subgrade are plausible. Interface depths, thicknesses, continuity, and material identities cannot be determined from the supplied metadata.",
+            "The reported pavement-base contrast is consistent with a dielectric or material boundary, potentially modified by moisture and compaction, but does not uniquely establish its cause.",
+            "The 200 MHz antenna likely emphasizes broader and potentially deeper features over thin-layer detail; actual penetration and resolution depend on local velocity, attenuation, antenna coupling, and acquisition settings."
+        ]
+    },
+    "gpr_imaging_mechanisms": {
+        "local_wave_velocity": "For the plausible relative-permittivity range of about 3–15, a nonmagnetic-medium estimate using v ≈ c/√εr gives roughly 0.08–0.17 m/ns; wetter or finer-grained zones could be slower. This is a conditional range, not a site calibration. Lower velocity increases two-way travel time for a given depth and changes the apparent curvature and scale of diffraction hyperbolas; velocity variation can also distort depth estimates and hyperbola fitting.",
+        "signal_attenuation_and_penetration": "At 200 MHz, the lower frequency generally favors deeper penetration and a broader footprint than higher-frequency systems, but penetration cannot be quantified from the metadata. Attenuation is expected to increase with moisture, conductivity, and dielectric loss, so wetter or finer-grained zones may show faster depth decay and reduced signal-to-noise ratio than clean, dry aggregate. Gain may compensate for depth decay and make deeper signals more visible, while ringing or persistent wavelets can occur depending on the antenna, coupling, and processing; their presence or severity is not established here.",
+        "background_scattering_and_clutter": "If the roadbed is heterogeneous as inferred, aggregate-size, compaction, and moisture variations could produce diffuse scattering and clutter, with stronger or more complex returns where contrasts are larger. The 200 MHz response spatially averages finer features, so individual small aggregates may be unresolved while broader heterogeneity contributes texture. Actual clutter level and signal-to-noise ratio are unknown; the reported pronounced pavement-base contrast indicates that this boundary is visible in the supplied processing description, not that all deeper zones have high SNR.",
+        "interface_reflection_and_polarity": "A pavement-base boundary can produce a laterally coherent horizontal band or wavelet when sufficiently continuous, consistent with the reported pronounced contrast. Reflection amplitude and polarity depend on the dielectric contrast across the interface, incidence, antenna coupling, and processing convention; the metadata does not establish which side has higher permittivity or the displayed polarity. At 200 MHz, vertical resolution is comparatively coarse and depends on local velocity and wavelet bandwidth, so thin adjacent layers may merge into a composite reflection rather than resolve separately.",
+        "calibrated_mechanism_summary": "This is a 200 MHz field-imaging regime in which broad pavement and roadbed contrasts are more plausible targets than thin individual layers. The reported pavement-base contrast is directly noted, while its material cause, polarity, depth, and continuity remain uncertain. Plausible velocity and attenuation vary with moisture and fines, affecting travel time, hyperbola shape, and depth-dependent visibility. Heterogeneous aggregate or subgrade could add diffuse clutter, but its strength and the achievable penetration are not specified by the supplied metadata."
+    }
+}

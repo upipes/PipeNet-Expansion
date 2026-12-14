@@ -1,0 +1,46 @@
+{
+    "dataset": "SD",
+    "display_name": "GPR-SD",
+    "model": "gpt-6-luna",
+    "observable_info": {
+        "surface_type": "Urban concrete and asphalt paved roads",
+        "climate_and_environment": "Dense municipal road infrastructure with layered engineered pavement, compacted subbase, and urban utility corridors subject to seasonal moisture variation",
+        "radar_setup": "Ground penetrating radar antennas operating at 200-400 MHz center frequencies with a 97 ns time window",
+        "processing_notes": "Standard MATGPR preprocessing workflow including ground-wave removal and time-varying gain compensation"
+    },
+    "subsurface_condition_inference": {
+        "soil_composition": "Likely engineered pavement over compacted granular roadbed: concrete and/or asphalt surface layers above crushed-stone aggregate, sand, and locally fine-grained subgrade or fill. Aggregate size, fines, compaction, and urban fill may vary laterally. Plausible bulk relative permittivity is about 4–10 for relatively dry pavement and coarse granular materials, increasing to roughly 10–25 or more where finer materials or moisture are present; these are broad, non-unique ranges, not site measurements.",
+        "water_content_and_conductivity": "Concrete and asphalt surfaces restrict direct infiltration, so moisture is likely spatially variable and enters mainly through cracks, joints, edges, drainage features, or utility excavations. Compacted granular layers may drain relatively well, while fines-rich subgrade and disturbed utility corridors can retain more water. Dry coarse materials are generally weakly conductive; moisture and dissolved ions can raise bulk conductivity and dielectric permittivity, especially in fine-grained or urban fill. No moisture or conductivity values can be determined from the supplied metadata alone.",
+        "layer_structure": "A plausible sequence is a concrete slab or asphalt wearing/binder course, one or more compacted aggregate base and subbase layers, then native soil or urban fill. Interfaces may occur from decimeters to around a meter or more below the surface, but their depths are not established by the stated information. Material, compaction, moisture, and thickness contrasts can produce radar reflections; uniform layers or gradational boundaries may yield weak reflections. Utility trenches and repairs may create localized discontinuities. The 200–400 MHz antennas and 97 ns window provide subsurface sensitivity, but depth interpretation requires site-specific velocity calibration and observed radar data.",
+        "causal_reasoning_chain": [
+            "Urban concrete and asphalt imply engineered, layered pavement rather than an exposed natural soil surface.",
+            "Pavement sealing limits widespread rainfall infiltration; cracks, joints, edges, and disturbed corridors provide preferential pathways, so moisture is likely heterogeneous.",
+            "Compacted aggregate bases favor drainage, whereas fines-rich subgrade or fill can retain water; this creates spatial variation in permittivity and conductivity.",
+            "Aggregate grading, fines, compaction, repairs, and utility excavation create lateral and vertical material contrasts that may form radar-reflective interfaces.",
+            "The 200–400 MHz frequency range and 97 ns time window constrain the radar acquisition, but without traces, antenna coupling details, or calibrated wave velocity they do not establish actual layer depths or material properties."
+        ]
+    },
+    "uncertainty_calibration": {
+        "observed_conditions": [
+            "The surface is described as urban concrete and asphalt paved roads.",
+            "The setting is described as dense municipal road infrastructure with layered engineered pavement, compacted subbase, and urban utility corridors subject to seasonal moisture variation.",
+            "The stated GPR antennas operate at 200–400 MHz center frequencies with a 97 ns time window.",
+            "The stated processing includes standard MATGPR preprocessing, ground-wave removal, and time-varying gain compensation.",
+            "No radar traces, site-specific velocity calibration, moisture or conductivity measurements, or verified layer depths are supplied."
+        ],
+        "conditional_subsurface_states": [
+            "A pavement-over-compacted-granular-base structure is plausible, with locally variable fine-grained subgrade or urban fill; actual materials and layer sequence are unverified.",
+            "Bulk relative permittivity may be roughly 4–10 in relatively dry pavement or coarse granular material and roughly 10–25 or higher in finer or wetter material; these are broad plausible ranges, not measurements.",
+            "Moisture is plausibly heterogeneous: pavement may limit widespread infiltration, while cracks, joints, edges, drainage features, and utility excavations may permit localized wetting. The supplied information does not establish actual moisture levels.",
+            "Conductivity is plausibly lower in dry coarse aggregate and higher where moisture, dissolved ions, fines, or disturbed fill are present; no site-specific conductivity can be inferred.",
+            "Pavement, base, subbase, and subgrade interfaces or utility-trench boundaries may produce reflections where material or moisture contrasts are sufficient. Their presence, continuity, and depth are not established."
+        ]
+    },
+    "gpr_imaging_mechanisms": {
+        "local_wave_velocity": "For the broad plausible relative-permittivity range of about 4–25, a nonmagnetic-medium estimate v ≈ c/√εr gives roughly 0.06–0.15 m/ns; dry coarse materials may lie toward the faster end and wetter or finer materials toward the slower end. At a fixed depth, lower velocity increases two-way travel time; without calibration, time-to-depth conversion is uncertain. Velocity contrasts can bend diffraction hyperbolae and change their curvature, so a single assumed velocity may misestimate target geometry or depth.",
+        "signal_attenuation_and_penetration": "Attenuation generally increases with frequency and, conditionally, with moisture, conductivity, and fine-grained content; thus 400 MHz data may lose high-frequency energy more rapidly than 200 MHz data, especially in wetter or more conductive zones. Dry, coarse, resistive pavement and aggregate could permit greater penetration, while wet fines or conductive urban fill could cause stronger depth decay and reduced penetration. The 97 ns window sets recording duration, not a guaranteed investigation depth. Time-varying gain can make late arrivals more visible but also amplify noise and clutter; ringing or persistent bands cannot be confirmed without traces.",
+        "background_scattering_and_clutter": "Compacted aggregate, variable grading, repairs, and possible utility backfill could create spatially variable scattering and clutter, plausibly moderate and locally high where materials are heterogeneous. More uniform pavement or aggregate may produce comparatively coherent backgrounds; coarse inclusions and trench boundaries may lower local signal-to-noise ratio. Actual texture, clutter level, and SNR are not observable from the metadata alone.",
+        "interface_reflection_and_polarity": "Pavement-to-base and base-to-subgrade boundaries may appear as subhorizontal banding where they are laterally continuous and have sufficient dielectric contrast; thickness changes, repairs, and trenches may disrupt or diffract those bands. For a normally incident wave, the electric-field reflection coefficient has polarity set by the direction of dielectric-impedance contrast: reflection from lower to higher permittivity is typically polarity-reversed, while higher to lower is typically same-polarity, subject to antenna and processing conventions. At 200–400 MHz, nominal quarter-wavelength vertical resolution for the plausible velocity range is approximately 0.04–0.19 m; actual separability depends on bandwidth, wavelet, attenuation, and processing, so thin layers may merge.",
+        "calibrated_mechanism_summary": "This is a pavement GPR setting in which coherent, approximately horizontal reflections are plausible at engineered layer boundaries, with localized diffraction and clutter possible around aggregate variability, repairs, and utility corridors. Plausible velocity spans about 0.06–0.15 m/ns, making inferred depths and hyperbola curvature sensitive to local material and moisture; no site-specific depth estimate is justified. Attenuation and penetration are expected to vary substantially with frequency and local moisture or fines, while gain may enhance late-time noise as well as signal. These are conditional imaging expectations, not observations of the unprovided B-scans."
+    }
+}

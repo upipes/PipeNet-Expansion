@@ -1,0 +1,46 @@
+{
+    "dataset": "open_source",
+    "display_name": "GPR-IRSUV",
+    "model": "gpt-6-luna",
+    "observable_info": {
+        "surface_type": "Multi-site civil infrastructure and road surfaces",
+        "climate_and_environment": "Field GPR surveys conducted across multiple infrastructure sites in Morocco (2019-2024), spanning semi-arid to Mediterranean coastal/inland climates with calcareous/sandy subgrade soils",
+        "radar_setup": "Dual-frequency GPR survey antennas operating at 200 MHz and 400 MHz center frequencies",
+        "processing_notes": "Heterogeneous multi-site field B-scan profiles covering utilities and subsurface voids under dry-to-moderate moisture"
+    },
+    "subsurface_condition_inference": {
+        "soil_composition": "Road sections plausibly contain engineered asphalt or concrete over compacted granular base and subbase, with calcareous aggregate and locally sandy or silty natural subgrade. Aggregate size, grading, compaction, and transitions between engineered fill and native soil are likely heterogeneous across sites. For predominantly dry mineral materials, plausible bulk relative permittivity is roughly 3–8 in asphalt and dry granular layers, with higher values (about 5–12 or more) possible in denser, finer, or moderately moist zones. These are broad material-based expectations, not measurements from the supplied metadata.",
+        "water_content_and_conductivity": "The stated dry-to-moderate moisture conditions and semi-arid to Mediterranean settings suggest generally low-to-moderate volumetric water content, but local wetter zones may occur from irrigation, leakage, drainage, or coastal/inland site differences. Pavement sealing can reduce direct rainfall infiltration through intact surfaces while directing water toward cracks, joints, edges, and utility trenches. Sandy and coarse granular materials tend to drain readily; finer or carbonate-rich soils may retain more water. Bulk electrical conductivity is plausibly low to moderate in dry, clean granular material, with localized increases where moisture, clay/fines, or dissolved salts are greater. No site-specific conductivity or water-content values can be established from the metadata alone.",
+        "layer_structure": "A plausible sequence is pavement surface (asphalt or concrete), compacted base, subbase or engineered fill, and natural calcareous/sandy subgrade. Pavement and aggregate-layer boundaries may produce radar reflections where dielectric properties or compaction change; interfaces can be laterally variable because of repairs, utilities, voids, and multi-site construction differences. The 200 MHz antenna can generally provide greater penetration with lower resolution than 400 MHz, while 400 MHz can better resolve shallow layer boundaries but is more attenuated. Actual interface depths and continuity cannot be inferred without calibrated travel times, velocity estimates, and profile observations.",
+        "causal_reasoning_chain": [
+            "Multi-site road and civil-infrastructure surfaces imply engineered pavement and granular layers over variable native ground, rather than one uniform soil profile.",
+            "Morocco's semi-arid to Mediterranean range and the stated dry-to-moderate survey conditions support generally limited-to-moderate moisture, while local drainage, leakage, and finer soils can create wetter patches.",
+            "Intact pavement limits direct infiltration; cracks, joints, edges, and utility backfill provide preferential pathways, causing localized moisture and conductivity contrasts.",
+            "Calcareous and sandy materials are typically mineral-rich and often relatively resistive when dry; changes in fines, compaction, water, or salinity can increase permittivity and conductivity and alter radar reflection and attenuation.",
+            "Pavement, base, subbase, and subgrade transitions are plausible dielectric interfaces, but their depths and lateral continuity require interpretation of the actual B-scans and site-specific calibration.",
+            "The 200 and 400 MHz antennas provide complementary penetration and resolution, but frequency metadata alone does not determine material properties or layer depths."
+        ]
+    },
+    "uncertainty_calibration": {
+        "observed_conditions": [
+            "The dataset covers multiple civil-infrastructure and road-surface sites in Morocco surveyed during 2019–2024.",
+            "The stated environments range from semi-arid to Mediterranean coastal and inland climates, with calcareous or sandy subgrade soils.",
+            "Dual-frequency GPR antennas with 200 MHz and 400 MHz center frequencies were used.",
+            "The supplied processing notes describe heterogeneous multi-site B-scans covering utilities and subsurface voids under dry-to-moderate moisture conditions."
+        ],
+        "conditional_subsurface_states": [
+            "Pavement over compacted granular base and subbase, followed by natural subgrade, is plausible but not confirmed for every site; pavement type and layer sequence may vary.",
+            "Dry mineral pavement and granular materials may have relative permittivity around 3–8; denser, finer, or moderately moist zones may be higher, roughly 5–12 or more. These are broad expectations, not site measurements.",
+            "Moisture is likely low to moderate overall under the stated conditions, but may vary locally near joints, cracks, drainage paths, utility trenches, or leaks.",
+            "Conductivity is plausibly low to moderate in dry, clean granular material and may be higher where moisture, fines, or dissolved salts are present; no site-specific values are provided.",
+            "Aggregate texture, compaction, backfill, and transitions between engineered layers and native ground are likely heterogeneous across sites, but their degree and locations are unknown."
+        ]
+    },
+    "gpr_imaging_mechanisms": {
+        "local_wave_velocity": "For plausible dry-to-moderately moist mineral pavement and granular layers, a broad representative EM velocity is about 0.09–0.17 m/ns (from v ≈ c/√εr for εr ≈ 3–12). Higher permittivity would mean slower propagation and longer two-way travel time for a given depth. Point-target hyperbolas become more curved in time with slower velocity; velocity estimates and depth conversion require site-specific calibration, and the stated range is not a measurement.",
+        "signal_attenuation_and_penetration": "Attenuation is expected to depend on frequency, moisture, conductivity, and material loss. The 200 MHz antenna would generally offer greater penetration but coarser resolution than 400 MHz; 400 MHz would generally resolve shallower features better and lose energy more rapidly with depth. Moisture, conductive fines, or salts could increase attenuation and shorten penetration. Amplitude decay, ringing, and apparent depth visibility also depend on antenna coupling, system response, processing, and gain; these cannot be determined from the metadata alone.",
+        "background_scattering_and_clutter": "Heterogeneous aggregate, variable compaction, repairs, and utility backfill could produce moderate to locally strong scattering and clutter, reducing signal-to-noise ratio and obscuring weak targets. Cleaner, more uniform dry granular zones could have lower background clutter and better SNR. The actual texture, clutter level, and SNR are profile-dependent and are not directly specified.",
+        "interface_reflection_and_polarity": "Pavement-base or base-subbase boundaries could appear as approximately horizontal bands where laterally continuous dielectric contrasts exist, but construction variability may make them discontinuous or irregular. For a normally incident wave, reflection polarity depends on the direction of the dielectric (or impedance) contrast: reflection from lower to higher permittivity is typically positive in the usual GPR convention, while higher to lower is typically negative; display polarity may be reversed by system or processing conventions. Vertical resolution is limited and generally improves with higher frequency, so 400 MHz may separate shallow boundaries better than 200 MHz, subject to attenuation and bandwidth.",
+        "calibrated_mechanism_summary": "These multi-site profiles plausibly combine pavement-layer reflections with localized utility or void responses over heterogeneous granular and calcareous/sandy ground. Under the stated dry-to-moderate conditions, propagation may be relatively favorable in some zones, while wetter, finer, or saltier patches could slow the wave and increase attenuation. The 200 MHz data should generally favor penetration and the 400 MHz data shallow resolution, with site-specific tradeoffs in clutter and signal loss. Layer depths, continuity, polarity as displayed, and target detectability require the actual B-scans and local calibration."
+    }
+}

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4a5eed16-e3ec-427e-89c7-1f988b258fcb" name="变更" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="Vue Single File Component" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectId" id="23OwRtDJvyjHDCOjzPHYySYPmVO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "WebServerToolWindowFactoryState": "false",
+    "last_opened_file_path": "D:/桌面/invoice_management",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "spring.configuration.checksum": "6f84bde314ed9499ddb2002da462ba78",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\桌面\invoice_management\front_end\src" />
+      <recent name="D:\桌面\毕业设计\invoice_management\front_end\src\image" />
+      <recent name="D:\桌面\毕业设计\invoice_management\front_end\src\views" />
+      <recent name="D:\桌面\毕业设计\invoice_management\front_end\src\assets" />
+      <recent name="D:\桌面\毕业设计\invoice_management\front_end\src\assets\css" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\桌面\invoice_management\front_end\src\assets\file" />
+      <recent name="D:\桌面\invoice_management\front_end\src" />
+      <recent name="D:\桌面\invoice_management\front_end\src\assets" />
+      <recent name="D:\桌面\毕业设计\invoice_management\front_end\src\image" />
+      <recent name="D:\A作业\大三上实训\项目作业\项目代码\invoice_management\back_end\src\main\java\com\waitGetSomeSleep\InvoiceManagment" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.demo.controller" />
+      <recent name="com.example.demo.mapper" />
+      <recent name="com.example.demo.entity" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.serve">
+    <configuration default="true" type="AZURE_FUNCTION_SUPPORT" factoryName="Run Functions">
+      <option name="appName" />
+      <option name="appServicePlanName" />
+      <option name="appServicePlanResourceGroup" />
+      <option name="appSettingsKey" value="d95121e9-545e-477a-bece-b603582e01d8" />
+      <option name="artifact" />
+      <option name="autoPort" value="true" />
+      <option name="debugOptions" />
+      <option name="deployment" />
+      <option name="deploymentStagingDirectoryPath" />
+      <option name="funcPath" />
+      <option name="funcPort" value="0" />
+      <option name="hostJsonPath" />
+      <option name="insightsName" />
+      <option name="instrumentationKey" />
+      <option name="javaVersion" />
+      <option name="localSettingsJsonPath" />
+      <option name="moduleName" />
+      <option name="os" />
+      <option name="pricingTier" />
+      <option name="providerMap">
+        <map />
+      </option>
+      <option name="region" />
+      <option name="resourceGroup" />
+      <option name="stagingFolder" />
+      <option name="subscription" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="generator" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="InvoiceManagement" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.waitGetSomeSleep.InvoiceManagment.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.waitGetSomeSleep.InvoiceManagment" />
+      <option name="MAIN_CLASS_NAME" value="com.waitGetSomeSleep.InvoiceManagment.generator" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="generator.contextLoads" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="InvoiceManagement" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.waitGetSomeSleep.InvoiceManagment.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.waitGetSomeSleep.InvoiceManagment" />
+      <option name="MAIN_CLASS_NAME" value="com.waitGetSomeSleep.InvoiceManagment.generator" />
+      <option name="METHOD_NAME" value="contextLoads" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="mvnw" type="ShConfigurationType" temporary="true">
+      <option name="SCRIPT_TEXT" value="" />
+      <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
+      <option name="SCRIPT_PATH" value="$PROJECT_DIR$/back_end/mvnw" />
+      <option name="SCRIPT_OPTIONS" value="" />
+      <option name="INDEPENDENT_SCRIPT_WORKING_DIRECTORY" value="true" />
+      <option name="SCRIPT_WORKING_DIRECTORY" value="$PROJECT_DIR$/back_end" />
+      <option name="INDEPENDENT_INTERPRETER_PATH" value="true" />
+      <option name="INTERPRETER_PATH" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="EXECUTE_IN_TERMINAL" value="true" />
+      <option name="EXECUTE_SCRIPT_FILE" value="true" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="InvoiceManagment" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="InvoiceManagement" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.waitGetSomeSleep.InvoiceManagment.InvoiceManagment" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="serve" type="js.build_tools.npm" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/front_end/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="serve" />
+      </scripts>
+      <node-interpreter value="node" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.generator.contextLoads" />
+      <item itemvalue="JUnit.generator" />
+      <item itemvalue="npm.serve" />
+      <item itemvalue="Shell Script.mvnw" />
+      <item itemvalue="Spring Boot.InvoiceManagment" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.generator.contextLoads" />
+        <item itemvalue="JUnit.generator" />
+        <item itemvalue="Shell Script.mvnw" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="4a5eed16-e3ec-427e-89c7-1f988b258fcb" name="变更" comment="" />
+      <created>1641618439304</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1641618439304</updated>
+      <workItem from="1641618441226" duration="563000" />
+      <workItem from="1641619023100" duration="80000" />
+      <workItem from="1641619115125" duration="3240000" />
+      <workItem from="1641624984976" duration="10874000" />
+      <workItem from="1641639967920" duration="211000" />
+      <workItem from="1641640186336" duration="42000" />
+      <workItem from="1641640244659" duration="13372000" />
+      <workItem from="1641656482779" duration="2394000" />
+      <workItem from="1641658896200" duration="8276000" />
+      <workItem from="1641705120836" duration="8230000" />
+      <workItem from="1641716935934" duration="2268000" />
+      <workItem from="1641737001018" duration="449000" />
+      <workItem from="1641737452738" duration="360000" />
+      <workItem from="1641737859266" duration="155000" />
+      <workItem from="1641738030508" duration="122000" />
+      <workItem from="1641738174113" duration="472000" />
+      <workItem from="1641738656454" duration="1777000" />
+      <workItem from="1641792168719" duration="8531000" />
+      <workItem from="1641806139139" duration="9616000" />
+      <workItem from="1641815789686" duration="21699000" />
+      <workItem from="1641877805626" duration="13771000" />
+      <workItem from="1641901267101" duration="2237000" />
+      <workItem from="1641904537669" duration="246000" />
+      <workItem from="1641915794242" duration="3975000" />
+      <workItem from="1641924017927" duration="3000" />
+      <workItem from="1641955190703" duration="4373000" />
+      <workItem from="1642337586443" duration="466000" />
+      <workItem from="1649474012531" duration="84000" />
+      <workItem from="1649474241909" duration="81000" />
+      <workItem from="1654690879010" duration="1138000" />
+      <workItem from="1654692169938" duration="83000" />
+      <workItem from="1654692767691" duration="418000" />
+      <workItem from="1654693297233" duration="8000" />
+      <workItem from="1654713579207" duration="337000" />
+      <workItem from="1654749279195" duration="1925000" />
+      <workItem from="1654755843885" duration="45204000" />
+      <workItem from="1654805385164" duration="1105000" />
+      <workItem from="1654811035629" duration="1369000" />
+      <workItem from="1654825979487" duration="4673000" />
+      <workItem from="1654831236778" duration="121000" />
+      <workItem from="1654831552495" duration="2217000" />
+      <workItem from="1671700697971" duration="2976000" />
+      <workItem from="1671715839506" duration="2353000" />
+      <workItem from="1671761967222" duration="2758000" />
+      <workItem from="1671765398140" duration="2218000" />
+      <workItem from="1671775440264" duration="2977000" />
+      <workItem from="1713208969984" duration="67657000" />
+      <workItem from="1713515577234" duration="38836000" />
+      <workItem from="1713573170848" duration="60000" />
+      <workItem from="1713765882736" duration="3035000" />
+      <workItem from="1714447766043" duration="638000" />
+      <workItem from="1714902572121" duration="1874000" />
+      <workItem from="1715254991547" duration="796000" />
+      <workItem from="1715271136538" duration="99532000" />
+      <workItem from="1715799351036" duration="826000" />
+      <workItem from="1715817469226" duration="32000" />
+      <workItem from="1715935604113" duration="862000" />
+      <workItem from="1716031379887" duration="4638000" />
+      <workItem from="1716132934509" duration="673000" />
+      <workItem from="1727279357891" duration="50000" />
+      <workItem from="1740490674574" duration="603000" />
+      <workItem from="1782031207195" duration="15528000" />
+      <workItem from="1782548663593" duration="38278000" />
+      <workItem from="1782838942861" duration="15817000" />
+      <workItem from="1783082511819" duration="737000" />
+      <workItem from="1783090521738" duration="45000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

@@ -1,0 +1,47 @@
+{
+    "dataset": "Road",
+    "display_name": "GPR-Road",
+    "model": "gpt-6-luna",
+    "observable_info": {
+        "surface_type": "Mixed concrete, asphalt, and unpaved road surfaces",
+        "climate_and_environment": "Diverse urban, suburban, and rural road corridors with variable surface sealing and direct moisture exposure on unpaved sections",
+        "radar_setup": "GSSI SIR-30 ground penetrating radar system operating over a broad frequency range of 50-600 MHz, 512 samples per trace, 70 ns time window",
+        "processing_notes": "Multi-frequency wideband B-scan profiles spanning shallow pavement to medium subgrade depth"
+    },
+    "subsurface_condition_inference": {
+        "soil_composition": "Plausibly a mixture of engineered pavement materials and natural roadbed soils: concrete or asphalt over compacted crushed-stone aggregate, granular base/subbase, and locally fine-grained or coarse natural subgrade. Aggregate size, fines content, compaction, and material transitions are likely heterogeneous across corridors. As broad qualitative expectations, dry mineral aggregate and soils may have relative permittivity around 4–9, with higher values—often roughly 8–20 or more—where water content and fine-grained material increase; these are plausible ranges, not site measurements.",
+        "water_content_and_conductivity": "Moisture is likely spatially variable. Sealed concrete and asphalt generally limit direct infiltration through intact surfaces, while joints, cracks, edges, and drainage pathways can admit water; unpaved sections are directly exposed to rainfall and may retain moisture, especially where fines are present. Greater water content and clay/fines generally increase dielectric permittivity and bulk electrical conductivity, while coarse, dry, well-drained aggregate is likely less conductive. No quantitative moisture or conductivity can be established from the metadata alone.",
+        "layer_structure": "A plausible sequence is a pavement slab or asphalt layer, followed by one or more compacted granular base/subbase layers, then natural subgrade. Layer thicknesses and depths cannot be determined from the stated acquisition settings alone. Interfaces may occur at pavement-base, base-subbase, and engineered-fill/subgrade contacts; their radar contrast would depend on changes in moisture, material, compaction, and permittivity. Cracks, repairs, drainage features, and mixed surface types may make interfaces laterally discontinuous or variable in contrast.",
+        "causal_reasoning_chain": [
+            "Mixed concrete, asphalt, and unpaved corridors imply multiple pavement and roadbed construction types, so subsurface materials and interfaces are likely heterogeneous.",
+            "Road construction commonly places compacted aggregate base and subbase over natural soil; therefore a pavement-over-granular-layers-over-subgrade sequence is plausible, but not confirmed.",
+            "Surface sealing can reduce direct infiltration through intact pavement, while cracks, joints, edges, and unpaved exposure allow spatially variable water entry and retention.",
+            "Water content, fines, and material composition jointly affect dielectric permittivity and conductivity, so radar interface contrast and attenuation are expected to vary across locations.",
+            "The 50–600 MHz bandwidth and 70 ns time window support investigation across shallow pavement to medium subsurface, but without calibrated velocities, site measurements, or observed radar events they do not establish layer depths or specific material properties."
+        ]
+    },
+    "uncertainty_calibration": {
+        "observed_conditions": [
+            "Surface types include mixed concrete, asphalt, and unpaved road surfaces.",
+            "The corridors span diverse urban, suburban, and rural environments, with variable surface sealing and direct moisture exposure on unpaved sections.",
+            "The stated system is a GSSI SIR-30 operating over a broad 50–600 MHz frequency range, with 512 samples per trace and a 70 ns time window.",
+            "Processing notes describe multi-frequency wideband B-scan profiles intended to span shallow pavement to medium subgrade depth.",
+            "No site-calibrated wave velocities, measured moisture or conductivity, layer depths, or specific radar events are provided."
+        ],
+        "conditional_subsurface_states": [
+            "A pavement-over-compacted granular base or subbase-over-natural-subgrade sequence is plausible, but is not confirmed and may vary by corridor.",
+            "Roadbed materials are likely heterogeneous in aggregate size, fines, compaction, and transitions; locally fine-grained or coarse natural subgrade is possible.",
+            "Moisture is likely spatially variable: intact sealed pavement may limit infiltration, while cracks, joints, edges, drainage pathways, and exposed unpaved sections may admit or retain water.",
+            "Dry mineral aggregate and soil may plausibly have relative permittivity around 4–9; wetter or finer-grained material may be higher, roughly 8–20 or more. These are broad expectations, not measurements.",
+            "Conductivity and attenuation may be higher where moisture or fines increase, but cannot be quantified from the metadata.",
+            "Pavement-base, base-subbase, and engineered-fill/subgrade contacts are plausible reflectors; their continuity and strength are uncertain and depend on contrasts in material, moisture, compaction, and permittivity."
+        ]
+    },
+    "gpr_imaging_mechanisms": {
+        "local_wave_velocity": "For plausible nonmagnetic road materials with relative permittivity roughly 4–9, velocity is approximately 0.10–0.15 m/ns; wetter or finer-grained material with permittivity around 8–20 could be approximately 0.067–0.106 m/ns. These are conditional estimates, not site-calibrated values. Lower velocity increases two-way travel time for a given depth and changes diffraction-hyperbola curvature; velocity variation between layers can distort depth conversion and curvature-based estimates.",
+        "signal_attenuation_and_penetration": "Higher frequencies generally provide finer resolution but attenuate more rapidly and are more vulnerable to loss in conductive, wet, or fine-grained material; lower frequencies generally penetrate farther but resolve thin pavement layers less sharply. Amplitude is expected to decay with depth, potentially strongly in moist or conductive zones, so effective penetration is uncertain and may vary substantially across sealed and unpaved sections. Ringing or band-limited wavelets may occur, especially around strong shallow reflections; applied gain can make deeper events more visible but does not restore lost signal or establish true amplitude.",
+        "background_scattering_and_clutter": "Compacted granular layers, heterogeneous aggregate, repairs, cracks, and transitions may produce moderate to locally high scattering and clutter; smoother, more uniform pavement may yield a more coherent background. Expected signal-to-noise ratio is therefore spatially variable, with reduced SNR possible where attenuation, scattering, or surface-related ringing is strong. No clutter level or SNR is directly established by the supplied metadata.",
+        "interface_reflection_and_polarity": "A pavement-base contact may appear as a subhorizontal band where laterally continuous, but its visibility and continuity are uncertain. For a normally incident wave, reflection polarity depends on the sign of the dielectric-permittivity contrast across the interface: a transition to higher permittivity generally gives a positive reflection coefficient under the usual convention, while a transition to lower permittivity reverses it; processing and display conventions can affect displayed polarity. Thin pavement or closely spaced layers may be unresolved when their separation is below the effective vertical resolution, which depends on in-material wavelength and bandwidth; the 50–600 MHz setup alone does not determine that resolution.",
+        "calibrated_mechanism_summary": "The expected B-scan regime is heterogeneous and frequency-dependent: coherent shallow pavement reflections may coexist with variable granular clutter and locally attenuated deeper energy. Conditional road-material permittivities imply EM velocities broadly around 0.067–0.15 m/ns, but local moisture and material contrasts could shift travel times and diffraction curvature. Pavement-base and deeper layer contacts may form horizontal bands where continuous and dielectrically distinct, yet neither their depths nor polarity can be assigned without observed traces and calibration. Penetration and SNR are likely poorer in wetter or more conductive zones, while low-frequency components may retain deeper structure at reduced resolution."
+    }
+}

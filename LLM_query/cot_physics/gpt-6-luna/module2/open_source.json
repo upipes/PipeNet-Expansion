@@ -1,0 +1,278 @@
+{
+    "dataset": "open_source",
+    "display_name": "GPR-IRSUV",
+    "model": "gpt-6-luna",
+    "views": [
+        "global",
+        "[Geometric Form]-[Dominant Shape]",
+        "[Structural Context]-[Interaction Type]",
+        "[Signal Amplitude]-[Reflection Strength]",
+        "[Spatial Scale]-[Feature Footprint]",
+        "[Reflection Continuity]-[Signal Coherence]",
+        "[Physical Origin]-[Anomaly Source]",
+        "[Image Texture]-[Pattern Uniformity]",
+        "[Dimensionality]-[Feature Expression]",
+        "[Stratigraphic Relationship]-[Layer Interaction]",
+        "[Waveform Signature]-[Signal Complexity]"
+    ],
+    "classes": [
+        "cavity",
+        "normal",
+        "pipeline"
+    ],
+    "class_descriptions": [
+        {
+            "class_name": "cavity",
+            "verified_views": {
+                "global": "At the representative 0.09–0.17 m/ns velocity, a localized response may form a time-curved diffraction beneath pavement bands; depth cannot be inferred without site calibration. The 200 MHz view may retain deeper energy with broader features, while 400 MHz may sharpen shallow detail but attenuate sooner; heterogeneous granular scattering can obscure weaker returns.",
+                "[Geometric Form]-[Dominant Shape]": "A compact event may trace a time-curved diffraction beneath the pavement bands; with the calibrated 0.09–0.17 m/ns velocity range, slower propagation produces greater curvature in time for a point-like response. The arc may be locally irregular where heterogeneous aggregate scattering perturbs its flanks.",
+                "[Structural Context]-[Interaction Type]": "A localized event may interrupt, abut, or sit beneath approximately horizontal pavement-layer bands, marking a contrast against the surrounding stratified response. Construction variability can make those bands locally irregular, so apparent contact or truncation should be judged from the event’s geometry rather than assumed from a single crossing.",
+                "[Signal Amplitude]-[Reflection Strength]": "The event may show a strong reflection relative to adjacent returns because of the substantial dielectric contrast, though partial rubble or contact geometry could reduce its apparent strength. Recorded amplitude also depends on antenna coupling, system response, and gain, so brightness alone is not a direct measure of contrast.",
+                "[Spatial Scale]-[Feature Footprint]": "The response may occupy a compact to moderately broad lateral span in the section, with its apparent edges blurred by finite antenna bandwidth and footprint. The 200 MHz data may depict a broader footprint than the 400 MHz data; observed extent is therefore resolution-limited, not a direct boundary measurement.",
+                "[Reflection Continuity]-[Signal Coherence]": "A coherent event may persist across adjacent traces as a curved or locally band-like response, while its flanks may fragment where the boundary is irregular. Heterogeneous granular scattering can interrupt trace-to-trace continuity, so gaps in the visible event need not indicate gaps in the underlying interface.",
+                "[Physical Origin]-[Anomaly Source]": "A localized dielectric discontinuity consistent with an air- or rubble-filled subsurface region may produce a boundary response distinct from the surrounding pavement and granular material. At the representative 0.09–0.17 m/ns velocity, its travel-time position depends on local permittivity; 200 MHz may retain deeper context, whereas 400 MHz better resolves shallow boundaries but attenuates sooner, and aggregate scattering may mask portions of the response.",
+                "[Image Texture]-[Pattern Uniformity]": "The surrounding image may combine relatively even pavement bands with granular speckle that varies in density and amplitude. Locally stronger scattering from heterogeneous aggregate can make the texture mottled, while smoother zones may preserve more uniform layer reflections; these patterns are site-dependent rather than fixed across the survey.",
+                "[Dimensionality]-[Feature Expression]": "A B-scan records a two-dimensional slice, so the event’s apparent width and curvature describe its intersection with the survey line, not its full three-dimensional shape. A compact section response may extend along or across the line outside the displayed plane, which this view alone cannot establish.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "The event may lie below a pavement band, merge with its lower edge, or locally disrupt the band’s otherwise horizontal course. Variable construction can blur the boundary between layers, so relative position and apparent truncation are more defensible than assigning an exact interface depth without site calibration.",
+                "[Waveform Signature]-[Signal Complexity]": "The response may contain a sharp reflection with adjacent phase lobes and short ringing, while displayed polarity depends on impedance contrast and system or processing convention. Partial rubble and irregular boundaries can add overlapping waveform components; the band-limited antenna pulse may therefore appear complex rather than as a single isolated return."
+            },
+            "verification_history": [
+                {
+                    "round": 0,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Structural Context]-[Interaction Type]",
+                            "[Signal Amplitude]-[Reflection Strength]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Image Texture]-[Pattern Uniformity]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]",
+                            "[Waveform Signature]-[Signal Complexity]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "The hyperbola description is on-dimension, but frequency-dependent resolution, penetration, and clutter repeat across several other views. Keep the focus on shape and velocity-dependent curvature.",
+                            "[Structural Context]-[Interaction Type]": "The interface interaction is appropriate, but the 200/400 MHz tradeoff and clutter caveats are repeated across other views. Keep the focus on how the event relates to pavement bands.",
+                            "[Signal Amplitude]-[Reflection Strength]": "Amplitude and its dependence on coupling, gain, and processing are appropriate; frequency, depth visibility, and clutter overlap other views. Keep this view focused on relative reflection strength and its caveats.",
+                            "[Spatial Scale]-[Feature Footprint]": "Footprint and antenna-resolution effects fit this dimension, but the frequency and attenuation comparison is repeated elsewhere. Limit the description to apparent lateral extent and resolution effects.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Continuity and coherence are on-dimension, but frequency-resolution and clutter statements recur in other views. Keep the focus on lateral persistence versus fragmentation.",
+                            "[Image Texture]-[Pattern Uniformity]": "Texture is on-dimension, but frequency-dependent coverage and resolution repeat across the set. Keep the focus on surrounding speckle and layer-reflection uniformity.",
+                            "[Dimensionality]-[Feature Expression]": "The 2D-section limitation is relevant, but velocity, frequency, resolution, and attenuation caveats overlap other views. Keep the focus on what the section can and cannot establish about dimensional expression.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "The relationship to an interface is on-dimension, but the frequency tradeoff and clutter caveats are repeated elsewhere. Keep the focus on relative position and interaction with layers.",
+                            "[Waveform Signature]-[Signal Complexity]": "Waveform components and polarity caveats fit this dimension, but velocity curvature and frequency/attenuation tradeoffs repeat across other views. Keep the focus on waveform shape, phase, and ringing."
+                        }
+                    }
+                },
+                {
+                    "round": 1,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Physical Origin]-[Anomaly Source]"
+                        ],
+                        "issues": {
+                            "[Physical Origin]-[Anomaly Source]": "This view duplicates the geometric view's velocity-dependent travel-time curvature and repeats the amplitude view's strong-reflection claim. Keep it focused on the proposed physical cause, without restating geometry or signal strength."
+                        }
+                    }
+                },
+                {
+                    "round": 2,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Signal Amplitude]-[Reflection Strength]",
+                            "[Physical Origin]-[Anomaly Source]"
+                        ],
+                        "issues": {
+                            "[Signal Amplitude]-[Reflection Strength]": "Claims a strong reflection from a substantial dielectric contrast, but the calibration gives no measured contrast or amplitude. Make the strength conditional on the observed B-scan rather than asserting a cause.",
+                            "[Physical Origin]-[Anomaly Source]": "Introduces an air- or rubble-filled origin, which duplicates the amplitude view’s dielectric-contrast explanation and exceeds what the calibration establishes. Describe only a localized dielectric discontinuity without proposing its contents."
+                        }
+                    }
+                }
+            ],
+            "verified_pass": false
+        },
+        {
+            "class_name": "normal",
+            "verified_views": {
+                "global": "Across the 200 MHz and 400 MHz profiles, expect chiefly subhorizontal pavement and granular-layer bands, with continuity locally disrupted by aggregate scattering, construction variability, or coupling. In plausible mineral materials, velocity around 0.09–0.17 m/ns sets two-way travel-time spacing; 200 MHz favors deeper visibility, while 400 MHz sharpens shallow detail but attenuates more rapidly.",
+                "[Geometric Form]-[Dominant Shape]": "Dominant geometry should be subhorizontal, gently undulating reflector bands, with localized bends or short diffraction tails possible where interfaces or aggregate contrasts vary. At the calibrated 0.09–0.17 m/ns velocity, isolated point responses would form time-curved arcs; heterogeneous granular clutter may roughen or partly mask their outlines.",
+                "[Structural Context]-[Interaction Type]": "Laterally persistent pavement and granular interfaces may pass through the section with modest amplitude or phase changes where compaction or material contrast varies, rather than forming a strong localized interaction. Heterogeneous aggregate can add scattering that roughens these bands; increased loss in wetter or finer patches may weaken deeper arrivals, especially at 400 MHz.",
+                "[Signal Amplitude]-[Reflection Strength]": "Reflections are expected to be moderate and distributed along dielectric boundaries, with strength varying as impedance contrast, coupling, and processing gain vary. The 200 MHz channel may retain deeper energy, whereas the 400 MHz channel can show stronger shallow detail but faster amplitude decay; conductive or moist patches may further suppress later arrivals.",
+                "[Spatial Scale]-[Feature Footprint]": "Expected responses chiefly occupy broad lateral spans as layer-parallel bands, with smaller trace-to-trace variations superimposed rather than a single sharply bounded footprint. The 200 MHz channel can retain deeper broad patterns, while 400 MHz emphasizes finer shallow detail; attenuation and aggregate clutter may limit the visible extent in either channel.",
+                "[Reflection Continuity]-[Signal Coherence]": "Laterally coherent arrivals should persist across neighboring traces where dielectric boundaries remain consistent, appearing as connected bands with gradual amplitude or phase variation. Construction variability and heterogeneous aggregate can produce local gaps or fragmented segments; wetter or conductive patches may shorten coherent late-time runs.",
+                "[Physical Origin]-[Anomaly Source]": "The expected signal is chiefly generated by distributed dielectric contrasts at pavement and granular-layer boundaries, with smaller trace-to-trace fluctuations from aggregate heterogeneity and coupling. Reflection polarity follows the impedance contrast but may be inverted by display convention; moisture or conductive fines can alter travel time and attenuation without implying a discrete reflector.",
+                "[Image Texture]-[Pattern Uniformity]": "The background should appear as layered, moderately textured bands with superimposed speckle from heterogeneous aggregate, rather than as a uniformly smooth field. Scattering may locally reduce signal-to-noise ratio, while relatively uniform dry zones can look cleaner; 400 MHz tends to expose finer shallow texture and lose deeper texture sooner than 200 MHz.",
+                "[Dimensionality]-[Feature Expression]": "The principal expression is planar and extended across many adjacent traces, with interface relief represented by gradual changes in band position rather than a compact three-dimensional response. A genuinely point-like contrast could yield a localized diffraction, but its curvature depends on the local 0.09–0.17 m/ns velocity and may be obscured by clutter.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "Stacked reflectors should appear as ordered, approximately parallel bands, with separation and occasional convergence or offset reflecting changes in layer thickness and interface geometry. The 200 MHz response may merge closely spaced boundaries, whereas 400 MHz can distinguish shallower separations; attenuation and clutter can obscure deeper relationships.",
+                "[Waveform Signature]-[Signal Complexity]": "Traces may combine a dominant interface pulse with lower-amplitude ringing and superimposed small oscillations, producing moderate waveform complexity rather than a single isolated event. Aggregate scattering and variable coupling add trace-to-trace fluctuations; the 200 and 400 MHz antennas shape pulse detail differently, while moisture or conductive fines can weaken later arrivals."
+            },
+            "verification_history": [
+                {
+                    "round": 0,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Structural Context]-[Interaction Type]",
+                            "[Signal Amplitude]-[Reflection Strength]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Physical Origin]-[Anomaly Source]",
+                            "[Image Texture]-[Pattern Uniformity]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]",
+                            "[Waveform Signature]-[Signal Complexity]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "Missing view description.",
+                            "[Structural Context]-[Interaction Type]": "Missing view description.",
+                            "[Signal Amplitude]-[Reflection Strength]": "Missing view description.",
+                            "[Spatial Scale]-[Feature Footprint]": "Missing view description.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Missing view description.",
+                            "[Physical Origin]-[Anomaly Source]": "Missing view description.",
+                            "[Image Texture]-[Pattern Uniformity]": "Missing view description.",
+                            "[Dimensionality]-[Feature Expression]": "Missing view description.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "Missing view description.",
+                            "[Waveform Signature]-[Signal Complexity]": "Missing view description."
+                        }
+                    }
+                },
+                {
+                    "round": 1,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]",
+                            "[Waveform Signature]-[Signal Complexity]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "Duplicates the global view’s broad layer-band and frequency-resolution claims instead of focusing on geometric form. Keep the shape description, but remove the repeated velocity and antenna tradeoff.",
+                            "[Spatial Scale]-[Feature Footprint]": "Repeats the global view’s 200/400 MHz resolution and penetration comparison. Focus on lateral footprint and scale without restating frequency tradeoffs.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Overlaps substantially with Structural Context and Image Texture on scattering, interface roughness, attenuation, and frequency-dependent visibility. Restrict this view to lateral coherence and continuity.",
+                            "[Dimensionality]-[Feature Expression]": "Repeats the velocity range and hyperbola-curvature mechanism already covered under Geometric Form. Focus on dimensional expression; retain the conditional point-diffraction note without duplicating the calibration.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "Duplicates the global and geometric views’ frequency-dependent resolution and penetration claims. Focus on relationships among stacked interfaces and avoid repeating antenna tradeoffs.",
+                            "[Waveform Signature]-[Signal Complexity]": "Repeats velocity calibration and frequency-dependent attenuation already stated in other views. Focus on waveform complexity and its causes without restating those mechanisms."
+                        }
+                    }
+                },
+                {
+                    "round": 2,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Structural Context]-[Interaction Type]",
+                            "[Signal Amplitude]-[Reflection Strength]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Physical Origin]-[Anomaly Source]",
+                            "[Image Texture]-[Pattern Uniformity]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]",
+                            "[Waveform Signature]-[Signal Complexity]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "Physically consistent, but duplicates the global view’s layer-band, velocity, diffraction, and clutter claims. Keep this view focused on dominant geometry.",
+                            "[Structural Context]-[Interaction Type]": "Physically consistent, but repeats global and amplitude-view claims about frequency-dependent attenuation and repeats continuity/texture claims. Restrict it to how structures interact.",
+                            "[Signal Amplitude]-[Reflection Strength]": "Physically consistent, but duplicates the global view’s 200/400 MHz penetration-resolution comparison and the structural view’s attenuation claims. Focus on reflection strength and its controls.",
+                            "[Spatial Scale]-[Feature Footprint]": "Physically plausible, but duplicates global frequency tradeoffs and geometry/stratigraphic claims about extended bands. Focus on footprint and lateral extent.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Physically plausible, but repeats structural-context and texture-view claims about aggregate scattering, gaps, and attenuation. Focus on coherence across traces.",
+                            "[Physical Origin]-[Anomaly Source]": "Physically plausible, but duplicates structural and texture views’ aggregate-scattering claims and the signal-amplitude view’s moisture/attenuation claims. Focus on source mechanisms and polarity.",
+                            "[Image Texture]-[Pattern Uniformity]": "Physically plausible, but repeats clutter and attenuation claims from multiple views and the global frequency comparison. Focus on texture and uniformity.",
+                            "[Dimensionality]-[Feature Expression]": "Physically plausible, but duplicates geometric-form claims about point diffraction and velocity-dependent curvature. Focus on dimensional expression.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "Physically plausible, but repeats global frequency tradeoffs and geometric-form claims about band geometry. Focus on relationships among layers.",
+                            "[Waveform Signature]-[Signal Complexity]": "Physically plausible, but repeats amplitude-view frequency and attenuation claims and texture-view scattering claims. Focus on waveform shape and complexity."
+                        }
+                    }
+                }
+            ],
+            "verified_pass": false
+        },
+        {
+            "class_name": "pipeline",
+            "verified_views": {
+                "global": "Look for a compact, localized reflection with a curved diffraction arc against pavement-layer bands; at representative velocities of 0.09–0.17 m/ns, its curvature and two-way-time position vary with local permittivity and require site calibration for depth. The 200 MHz view may retain deeper energy with coarser detail, while 400 MHz may sharpen shallow curvature but attenuate faster amid aggregate and repair-related clutter.",
+                "[Geometric Form]-[Dominant Shape]": "The response may form a compact, approximately symmetric arch, with comparable limbs rising toward a rounded apex; unequal limbs or a skewed apex can result from local layering, antenna coupling, or clutter rather than shape alone. At representative velocities of 0.09–0.17 m/ns, local permittivity affects the time-domain curvature, while aggregate scattering may roughen the arc.",
+                "[Structural Context]-[Interaction Type]": "The localized response may interrupt, cross, or sit just below a pavement-layer band, with its relation to that band varying along the profile. Layer irregularity and aggregate scattering can obscure the junction; 400 MHz may resolve shallow separation more clearly, whereas 200 MHz may retain the deeper context with coarser detail.",
+                "[Signal Amplitude]-[Reflection Strength]": "Reflection strength may range from a faint diffraction to a strong, compact event, depending on dielectric contrast, coupling, and material loss; displayed polarity is not fixed by the metadata. Attenuation from moisture, conductive fines, or salts can weaken later-time energy, while the higher-frequency view may show stronger depth-related fading than 200 MHz.",
+                "[Spatial Scale]-[Feature Footprint]": "The visible footprint may span only a few neighboring traces, with a concentrated central return and boundaries that fade into the background rather than forming a sharply bounded patch. The 200–400 MHz bandwidths trade penetration against resolution, while attenuation and granular clutter can obscure weak margins and make the apparent lateral extent differ from the physical extent.",
+                "[Reflection Continuity]-[Signal Coherence]": "Trace-to-trace coherence may appear as a smoothly evolving event, with phase and amplitude changing progressively along its course; abrupt breaks, phase jitter, or isolated bright samples indicate reduced coherence. Heterogeneous aggregate and repairs can disrupt alignment, while local velocity variation across the 0.09–0.17 m/ns representative range can shift arrival timing and increase apparent waviness.",
+                "[Physical Origin]-[Anomaly Source]": "A compact return is consistent with localized scattering or reflection from a dielectric or impedance contrast, potentially involving a curved interface; polarity alone is not diagnostic because display convention and contrast direction are unspecified. Material loss and moisture-sensitive attenuation can reduce the returned energy, while aggregate and backfill heterogeneity add competing scatter that may mask or distort the response.",
+                "[Image Texture]-[Pattern Uniformity]": "The event may appear as a relatively organized curved return embedded in a mottled background, with scattered speckle from aggregate, compaction variation, or repairs. Greater clutter reduces contrast and can roughen the arc; 400 MHz may expose finer shallow texture, while its faster attenuation can leave deeper texture less distinct than at 200 MHz.",
+                "[Dimensionality]-[Feature Expression]": "A B-scan records a two-dimensional slice through a three-dimensional scattering volume, so a compact event cannot by itself establish the object's full shape, orientation, or extent out of plane. The 200 and 400 MHz antennas sample different bandwidth and penetration ranges, and attenuation or clutter can truncate the visible response, making a 2D footprint an incomplete projection.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "Where pavement interfaces are visible as ordered, roughly horizontal bands, the localized return may appear between successive bands or overlap one in time, leaving the ordering ambiguous when arrivals merge. Layer contrasts set the background sequence; local velocity variation within the representative 0.09–0.17 m/ns range shifts timing, and clutter or attenuation can hide weaker intervening bands.",
+                "[Waveform Signature]-[Signal Complexity]": "The waveform may combine a dominant curved arrival with weaker trailing oscillations or nearby scattered events, rather than a single isolated pulse. Their visibility depends on antenna bandwidth, system response, and gain; heterogeneous clutter can add complexity, while depth-dependent attenuation—often stronger at 400 MHz—can suppress later components relative to 200 MHz."
+            },
+            "verification_history": [
+                {
+                    "round": 0,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Structural Context]-[Interaction Type]",
+                            "[Signal Amplitude]-[Reflection Strength]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Physical Origin]-[Anomaly Source]",
+                            "[Image Texture]-[Pattern Uniformity]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]",
+                            "[Waveform Signature]-[Signal Complexity]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "Missing view description.",
+                            "[Structural Context]-[Interaction Type]": "Missing view description.",
+                            "[Signal Amplitude]-[Reflection Strength]": "Missing view description.",
+                            "[Spatial Scale]-[Feature Footprint]": "Missing view description.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Missing view description.",
+                            "[Physical Origin]-[Anomaly Source]": "Missing view description.",
+                            "[Image Texture]-[Pattern Uniformity]": "Missing view description.",
+                            "[Dimensionality]-[Feature Expression]": "Missing view description.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "Missing view description.",
+                            "[Waveform Signature]-[Signal Complexity]": "Missing view description."
+                        }
+                    }
+                },
+                {
+                    "round": 1,
+                    "audit": {
+                        "overall_pass": false,
+                        "conflicting_views": [
+                            "[Geometric Form]-[Dominant Shape]",
+                            "[Spatial Scale]-[Feature Footprint]",
+                            "[Reflection Continuity]-[Signal Coherence]",
+                            "[Physical Origin]-[Anomaly Source]",
+                            "[Dimensionality]-[Feature Expression]",
+                            "[Stratigraphic Relationship]-[Layer Interaction]"
+                        ],
+                        "issues": {
+                            "[Geometric Form]-[Dominant Shape]": "Duplicates the global description's localized curved diffraction, velocity-dependent curvature, and 200/400 MHz tradeoff. Keep this view focused on shape and arc symmetry; remove repeated frequency and velocity claims.",
+                            "[Spatial Scale]-[Feature Footprint]": "Repeats the global and geometric views' frequency-dependent footprint and attenuation claims. Focus on lateral extent and boundary sharpness without restating frequency tradeoffs.",
+                            "[Reflection Continuity]-[Signal Coherence]": "Duplicates the localized arc, aggregate clutter, and frequency tradeoff already covered by geometric and texture views. Focus exclusively on coherence across adjacent traces and along the event.",
+                            "[Physical Origin]-[Anomaly Source]": "Repeats geometric curvature, the representative velocity range, attenuation, and frequency comparisons. Focus on the scattering mechanism without restating those other dimensions.",
+                            "[Dimensionality]-[Feature Expression]": "Repeats the geometric view's apex and curved time-offset response and the frequency/velocity claims. Focus on the limits of interpreting a 2D section as three-dimensional geometry.",
+                            "[Stratigraphic Relationship]-[Layer Interaction]": "Overlaps the structural-context view in describing the event's position relative to pavement bands and repeats the frequency tradeoff. Distinguish this view by focusing on layer ordering or apparent overlap, without duplicating interaction or frequency claims."
+                        }
+                    }
+                },
+                {
+                    "round": 2,
+                    "audit": {
+                        "overall_pass": true,
+                        "conflicting_views": [],
+                        "issues": {}
+                    }
+                }
+            ],
+            "verified_pass": true
+        }
+    ]
+}

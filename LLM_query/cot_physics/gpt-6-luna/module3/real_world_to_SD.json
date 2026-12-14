@@ -1,0 +1,189 @@
+{
+    "source_dataset": "real_world",
+    "target_dataset": "SD",
+    "model": "gpt-6-luna",
+    "views": [
+        "global",
+        "[Geometric Form]-[Dominant Shape]",
+        "[Structural Context]-[Interaction Type]",
+        "[Signal Amplitude]-[Reflection Strength]",
+        "[Spatial Scale]-[Feature Footprint]",
+        "[Reflection Continuity]-[Signal Coherence]",
+        "[Physical Origin]-[Anomaly Source]",
+        "[Image Texture]-[Pattern Uniformity]",
+        "[Dimensionality]-[Feature Expression]",
+        "[Stratigraphic Relationship]-[Layer Interaction]",
+        "[Waveform Signature]-[Signal Complexity]"
+    ],
+    "target_classes": [
+        "cavity",
+        "crack",
+        "loose",
+        "normal",
+        "pipeline"
+    ],
+    "verified_pass": false,
+    "verification_history": [
+        {
+            "round": 0,
+            "overall_pass": false,
+            "failed_classes": [
+                "cavity",
+                "crack",
+                "loose",
+                "normal",
+                "pipeline"
+            ],
+            "issues": {
+                "cavity": "single_view_isolation: the global text also introduces irregular-lobe/curved-reflection morphology, altering the distinguishing view beyond the substituted view. remaining_view_preservation: true is asserted but no original nine-view content is provided to verify. electromagnetic_consistency: broadly calibrated and no clear label leakage; revise global text to avoid restating the substituted morphology and verify the nine unchanged views.",
+                "crack": "single_view_isolation: the global text introduces footprint-dependent expression and blur/masking, overlapping the substituted feature-footprint view. remaining_view_preservation: true is asserted but cannot be verified without the original views. electromagnetic_consistency: calibrated mechanisms are used and no clear label leakage; keep footprint/scale discussion confined to the substituted view and verify the unchanged views.",
+                "loose": "single_view_isolation: the global text adds compact diffracted energy, a subdued zone, and localized reflection disturbance, overlapping texture and pattern uniformity. remaining_view_preservation: true is asserted but cannot be verified without the original views. electromagnetic_consistency: calibrated mechanisms are used and no clear label leakage; remove texture-related additions from global text and verify the unchanged views.",
+                "normal": "single_view_isolation: the global text repeats interrupted or mottled coherence, changing the distinguishing view beyond its substituted text. remaining_view_preservation: true is asserted but cannot be verified without the original views. electromagnetic_consistency: calibrated mechanisms are used and no clear label leakage; avoid restating coherence changes in global text and verify the unchanged views.",
+                "pipeline": "single_view_isolation: the global text omits the substituted dimensionality contrast and does not clearly describe a class intervention; revise it to preserve the other views while limiting the intended change to feature expression. remaining_view_preservation: true is asserted but cannot be verified without the original views. electromagnetic_consistency: calibrated mechanisms are used and no clear label leakage; verify the nine unchanged views and make the intervention effect explicit without asserting unobserved image features."
+            }
+        },
+        {
+            "round": 1,
+            "overall_pass": false,
+            "failed_classes": [
+                "cavity",
+                "crack",
+                "loose",
+                "normal",
+                "pipeline"
+            ],
+            "issues": {
+                "cavity": "single_view_isolation: The substituted view introduces velocity and scattering qualifications that go beyond the stated dominant-shape substitution; keep it limited to the shape cue. remaining_view_preservation: Cannot verify the other nine views because their original texts are absent, despite the true flag. electromagnetic_consistency and label leakage: Consistent with calibrated mechanisms; no clear label leakage.",
+                "crack": "single_view_isolation: The substituted view discusses vertical resolution, which does not directly establish lateral footprint and broadens the intervention; keep the view focused on footprint uncertainty. remaining_view_preservation: Cannot verify the other nine views because their original texts are absent, despite the true flag. electromagnetic_consistency and label leakage: Consistent with calibrated mechanisms; no clear label leakage.",
+                "loose": "single_view_isolation: The substituted view adds wavelet and attenuation effects beyond pattern uniformity; keep it focused on background uniformity and localized variation. remaining_view_preservation: Cannot verify the other nine views because their original texts are absent, despite the true flag. electromagnetic_consistency and label leakage: Consistent with calibrated mechanisms; no clear label leakage.",
+                "normal": "single_view_isolation: The substituted view adds unresolved-return and depth-attenuation explanations beyond signal coherence; keep it focused on continuity/coherence. remaining_view_preservation: Cannot verify the other nine views because their original texts are absent, despite the true flag. electromagnetic_consistency and label leakage: Consistent with calibrated mechanisms; no clear label leakage.",
+                "pipeline": "single_view_isolation: The substituted view discusses antenna scales, velocity, attenuation, and fragmentation beyond the dimensionality/feature-expression cue; keep the substitution focused on concentrated versus sustained expression. remaining_view_preservation: Cannot verify the other nine views because their original texts are absent, despite the true flag. electromagnetic_consistency and label leakage: Consistent with calibrated mechanisms; no clear label leakage."
+            }
+        },
+        {
+            "round": 2,
+            "overall_pass": false,
+            "failed_classes": [
+                "cavity",
+                "crack",
+                "loose",
+                "normal",
+                "pipeline"
+            ],
+            "issues": {
+                "cavity": "single_view_isolation: the substituted dominant-shape cue describes both an irregular lobe and a curved reflection, blurring the intended loose-class substitution. Fix: state only the paired-class shape cue. remaining_view_preservation: the exact-match flag is asserted but the nine view texts are not provided for verification. electromagnetic_consistency and label leakage: pass; the global text uses calibrated, conditional mechanisms and does not name a class.",
+                "crack": "single_view_isolation: pass; only feature footprint is substituted. remaining_view_preservation: the exact-match flag is asserted but the nine view texts are not provided for verification. electromagnetic_consistency and label leakage: pass; the global text is calibrated and does not name a class.",
+                "loose": "single_view_isolation: the substituted pattern cue describes subhorizontal banding, introducing reflection continuity beyond pattern uniformity. Fix: describe only relative texture uniformity. remaining_view_preservation: the exact-match flag is asserted but the nine view texts are not provided for verification. electromagnetic_consistency and label leakage: pass; the global text is calibrated and does not name a class.",
+                "normal": "single_view_isolation: the substituted coherence cue adds mottled texture, crossing into image texture. Fix: describe only lateral continuity or interruption. remaining_view_preservation: the exact-match flag is asserted but the nine view texts are not provided for verification. electromagnetic_consistency and label leakage: pass; the global text is calibrated and does not name a class.",
+                "pipeline": "single_view_isolation: pass; the substituted feature-expression cue addresses concentrated versus sustained expression. remaining_view_preservation: the exact-match flag is asserted but the nine view texts are not provided for verification. electromagnetic_consistency and label leakage: pass; the global text is calibrated and does not name a class."
+            }
+        }
+    ],
+    "interventions": [
+        {
+            "class_name": "cavity",
+            "paired_class": "loose",
+            "distinguishing_view": "[Geometric Form]-[Dominant Shape]",
+            "confusion_analysis": "The original area's coarse 200 MHz response favors broad contrasts and can blur localized structure. In the new area, both a cavity and loose material may disturb layer bands and produce irregular scattering; a coherent curved diffraction favors a cavity, while diffuse irregularity favors loose material.",
+            "intervention_effect_reasoning": "Replacing only the dominant-shape cue with the loose-class cue weakens separability: an irregular localized lobe is less characteristic of a cavity than a smooth or asymmetric curved arc. The physical boundary is reached when cavity-related scattering no longer produces a discernibly organized arc. All other nine views and new-area EM conditions remain fixed.",
+            "substituted_view_text": "The dominant response may appear as an irregular localized lobe or curved reflection rather than a smoothly organized arc. This shape cue alone may not distinguish the source when the response lacks a clear, coherent contour.",
+            "intervened_views": {
+                "global": "A localized departure from otherwise subhorizontal pavement-layer reflections may appear as a curved diffraction with disturbed banding, though heterogeneous aggregate and utility-corridor clutter can produce similar responses. At 200–400 MHz, curvature and apparent depth depend on local velocity (about 0.06–0.15 m/ns); frequency-dependent attenuation may weaken later arrivals within the 97 ns record.",
+                "[Geometric Form]-[Dominant Shape]": "The dominant response may appear as an irregular localized lobe or curved reflection rather than a smoothly organized arc. This shape cue alone may not distinguish the source when the response lacks a clear, coherent contour.",
+                "[Structural Context]-[Interaction Type]": "The response may truncate, bend, or locally disrupt coherent pavement-to-base or base-to-subgrade bands, with adjacent diffracted energy where a strong dielectric boundary intersects those layers. At 200–400 MHz, thin interfaces may merge, and variable velocity, moisture-dependent attenuation, and repair or aggregate clutter can make the interaction appear discontinuous.",
+                "[Signal Amplitude]-[Reflection Strength]": "A localized return may be brighter or more strongly alternating than adjacent layer bands, but its relative amplitude should be judged against the local background rather than assigned a fixed strength. At 200–400 MHz, attenuation can reduce later-time energy—especially under wetter or finer conditions—while aggregate scattering and gain may respectively obscure or exaggerate apparent contrast.",
+                "[Spatial Scale]-[Feature Footprint]": "The lateral span of a curved return can indicate the extent of its response along the survey line, but is not necessarily the width of the underlying reflector. At 200–400 MHz, frequency-dependent attenuation can weaken the arc’s outer portions, while aggregate scattering may obscure its endpoints; the 97 ns window limits recording time, not footprint directly.",
+                "[Reflection Continuity]-[Signal Coherence]": "Pavement-layer bands may remain laterally coherent across much of a B-scan, then bend, terminate, or become locally interrupted near concentrated returns. At 200–400 MHz, these bands represent the resolvable response of interfaces; variable aggregate scattering can make their continuity fluctuate without requiring a change in the underlying layer boundary.",
+                "[Physical Origin]-[Anomaly Source]": "A localized dielectric contrast is one possible origin of concentrated reflected energy or disrupted layer bands, but the B-scan alone does not establish its material source. Apparent timing and diffraction shape depend on local velocity of roughly 0.06–0.15 m/ns; the 200–400 MHz wavelet, variable attenuation, and aggregate or repair-related clutter can blur or imitate the response.",
+                "[Image Texture]-[Pattern Uniformity]": "The background may show relatively even subhorizontal banding, contrasting with a localized zone of stronger alternating texture or compact diffracted energy. At 200–400 MHz, the wavelet sets the texture’s fine structure; attenuation can soften deeper detail, while heterogeneous aggregate may add localized speckle distinct from the surrounding pattern.",
+                "[Dimensionality]-[Feature Expression]": "A three-dimensional boundary intersected by a two-dimensional survey line may appear as a localized arc, with its recorded span representing only the line’s cross-section. The 200–400 MHz wavelet and local velocity of roughly 0.06–0.15 m/ns shape that expression; attenuation and variable urban-fill clutter can make the cross-section incomplete or asymmetric.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "A localized return may sit beneath a coherent pavement-layer band, coincide with it, or appear to interrupt and bend it, providing a visual relation between the response and the layer sequence. At 200–400 MHz, merged thin interfaces may obscure that relation, while the local 0.06–0.15 m/ns velocity range affects apparent timing.",
+                "[Waveform Signature]-[Signal Complexity]": "A concentrated reflection may be accompanied by alternating-polarity lobes and a curved diffraction tail, with observed polarity contingent on impedance contrast and antenna or processing convention. The 200–400 MHz wavelet and unresolved nearby interfaces can produce overlapping returns; stronger attenuation and aggregate clutter may truncate or complicate the signature."
+            }
+        },
+        {
+            "class_name": "crack",
+            "paired_class": "pipeline",
+            "distinguishing_view": "[Spatial Scale]-[Feature Footprint]",
+            "confusion_analysis": "Coarse resolution and aggregate clutter can make a narrow crack reflection resemble a utility-related response after transfer. A crack should have a narrow, localized footprint, whereas a pipeline response is generally more spatially extended.",
+            "intervention_effect_reasoning": "Replacing only the footprint cue with the pipeline-class cue weakens separability when a crack's detectable response appears spatially extended rather than narrow and localized. The physical failure boundary is the point at which the observed footprint no longer supports distinguishing a narrow disturbance from an extended one. All other nine views and new-area EM conditions remain fixed.",
+            "substituted_view_text": "The detectable response may have a spatially extended footprint rather than a narrow, localized one. Footprint is an image-level extent and need not equal physical width; if the extent is ambiguous, this cue alone may not distinguish a localized disturbance from a sustained one.",
+            "intervened_views": {
+                "global": "Expect a narrow, localized reflection or diffraction interrupting otherwise coherent pavement banding, with expression dependent on whether its thin interfaces are resolvable. The plausible 0.06–0.15 m/ns velocity range makes event time and arc curvature uncertain; 200–400 MHz bandwidth, variable attenuation, and aggregate clutter can blur or mask the response.",
+                "[Geometric Form]-[Dominant Shape]": "A compact event may form a short curved or kinked reflector, with curvature reflecting the local wave speed of roughly 0.06–0.15 m/ns rather than uniquely fixing geometry. Across 200–400 MHz, limited vertical separability and aggregate scattering can soften the arc, while frequency- and moisture-dependent attenuation may weaken its later-time portion.",
+                "[Structural Context]-[Interaction Type]": "The event may meet, interrupt, or sit between otherwise subhorizontal pavement returns, with overlap depending on whether adjacent interfaces are separable within the available bandwidth. At 200–400 MHz, aggregate backscatter can make the junction irregular; local velocity differences across pavement materials can also shift event timing relative to neighboring bands, while attenuation may reduce deeper associated returns.",
+                "[Signal Amplitude]-[Reflection Strength]": "A distinct amplitude peak or paired lobes may occur where a thin interface produces sufficient dielectric contrast, but strength also depends on incidence angle, orientation, and processing polarity or gain. The 200–400 MHz response may blend closely spaced contributions; attenuation at the higher frequencies and locally strong aggregate scattering can respectively reduce peak amplitude or obscure its contrast with surrounding returns.",
+                "[Spatial Scale]-[Feature Footprint]": "The detectable response may have a spatially extended footprint rather than a narrow, localized one. Footprint is an image-level extent and need not equal physical width; if the extent is ambiguous, this cue alone may not distinguish a localized disturbance from a sustained one.",
+                "[Reflection Continuity]-[Signal Coherence]": "A coherent event would retain a traceable phase and amplitude pattern across neighboring positions, whereas breaks or wavering alignment would indicate reduced lateral coherence. At 200–400 MHz, aggregate-scale scattering may disrupt that pattern; local velocity variation can shift its alignment, and stronger attenuation at higher frequency may preferentially diminish weaker portions.",
+                "[Physical Origin]-[Anomaly Source]": "A localized departure from the surrounding pavement response is consistent with a material discontinuity or localized change in layer properties, but the B-scan alone does not establish its origin. Its appearance depends on local wave speed and the 200–400 MHz response; attenuation can suppress associated returns, while heterogeneous aggregate may produce similar isolated departures.",
+                "[Image Texture]-[Pattern Uniformity]": "The background may appear as relatively even subhorizontal banding, with the localized response showing a contrasting patch of phase, amplitude, or texture. At 200–400 MHz, coarse aggregate can add fine-scale speckle; local velocity variation may bend or offset bands, while frequency- and moisture-dependent attenuation may make deeper texture less uniform in visibility.",
+                "[Dimensionality]-[Feature Expression]": "A narrow planar disturbance may express itself as a concentrated reflector or diffraction response, whereas a more extended disturbance may appear as a sustained band or repeated aligned returns. The 200–400 MHz antennas emphasize different spatial and vertical scales; local wave speed influences event shape, and attenuation or aggregate scattering can make a spatially extended response appear fragmented.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "The response may lie within a pavement band, truncate it, or overlap an adjacent interface, with the image showing whether the surrounding subhorizontal reflectors remain aligned. At 200–400 MHz, thin layer separations may merge into a composite event; local wave speed shifts apparent timing, and aggregate scattering may obscure the boundary between overlapping returns.",
+                "[Waveform Signature]-[Signal Complexity]": "The event may present as a single compact pulse, paired opposite-polarity lobes, or a more oscillatory packet, depending on how closely spaced reflected components combine. The 200–400 MHz wavelet and local wave speed shape pulse duration and separation; higher-frequency attenuation can suppress finer oscillations, while aggregate scattering may add small secondary components."
+            }
+        },
+        {
+            "class_name": "loose",
+            "paired_class": "cavity",
+            "distinguishing_view": "[Image Texture]-[Pattern Uniformity]",
+            "confusion_analysis": "Both classes can disrupt coherent pavement bands, and the original area's broad, heterogeneous response may obscure their distinction. Loose material is more likely to produce diffuse, irregular texture; a cavity more often produces a localized, organized curved diffraction.",
+            "intervention_effect_reasoning": "Replacing only the pattern-uniformity cue with the cavity-class cue weakens separability when the response looks relatively even rather than mottled and internally variable. The failure boundary is reached when localized variation is too weak to distinguish the affected pattern from the surrounding background. All other nine views and new-area EM conditions remain fixed.",
+            "substituted_view_text": "The background may show relatively even subhorizontal banding, with little localized departure in texture. If any variation is weak or spatially inconsistent, this image-pattern cue alone may not distinguish the affected zone from its surroundings.",
+            "intervened_views": {
+                "global": "Within the 97 ns record, expect a localized, irregular reflection disturbance against pavement-layer bands, potentially with diffuse scattering and a subdued zone beneath it. At 200–400 MHz, plausible 0.06–0.15 m/ns velocity variation can alter diffraction curvature, while frequency- and moisture-dependent attenuation and heterogeneous pavement aggregate limit penetration and contrast.",
+                "[Geometric Form]-[Dominant Shape]": "The dominant response may appear as an irregular localized lobe or curved reflection rather than a smoothly symmetric arc. Its apparent curvature can vary with local velocity across the calibrated 0.06–0.15 m/ns range; the 200–400 MHz wavelet and moderate-to-high local scattering may soften its outline without determining its physical shape.",
+                "[Structural Context]-[Interaction Type]": "The response may sit within, touch, or overlap pavement reflections, with its strongest interaction expressed as local coupling between an isolated return and the surrounding bands. At 200–400 MHz, finite wavelet length can merge closely spaced returns, while attenuation may weaken deeper interactions and heterogeneous backscatter can obscure their boundaries.",
+                "[Signal Amplitude]-[Reflection Strength]": "Reflection strength may vary across the feature, with a locally enhanced peak beside weaker, diffuse returns rather than a uniformly bright response. The 200–400 MHz wavelet shapes the peak’s apparent width, and depth-dependent attenuation can reduce its amplitude; variable pavement scattering may add nearby fluctuations, so brightness alone does not establish composition.",
+                "[Spatial Scale]-[Feature Footprint]": "The footprint may occupy a limited lateral interval, with a broader disturbed zone possible where the response grades into surrounding reflections. Its visible width is a wavefield footprint rather than a direct physical measurement: the 200–400 MHz bandwidth limits separation of close boundaries, and local velocity variation affects apparent dimensions.",
+                "[Reflection Continuity]-[Signal Coherence]": "Across the response, reflections may lose lateral coherence, appearing interrupted, mottled, or variably phase-aligned against more continuous pavement bands. At 200–400 MHz, unresolved returns can blend into a single irregular event; localized scattering can fragment continuity, while attenuation may leave weaker portions less traceable with depth.",
+                "[Physical Origin]-[Anomaly Source]": "The B-scan supports identifying a localized dielectric or structural contrast, but its waveform does not uniquely determine the underlying cause. Similar amplitude and phase patterns can arise from different subsurface conditions; without independent material information or calibrated velocity and polarity references, source attribution remains underdetermined.",
+                "[Image Texture]-[Pattern Uniformity]": "The background may show relatively even subhorizontal banding, with little localized departure in texture. If any variation is weak or spatially inconsistent, this image-pattern cue alone may not distinguish the affected zone from its surroundings.",
+                "[Dimensionality]-[Feature Expression]": "A single B-scan establishes only a two-dimensional slice through the response, showing its position and variation along the survey line and with recording time. The 0.06–0.15 m/ns velocity range makes depth interpretation uncertain, and the 97 ns window provides no lateral extent beyond the imaged section.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "The response may occur below, within, or across subhorizontal pavement-layer reflections; its apparent position relative to those bands is more defensible than assigning a specific layer. Thin boundaries can merge within the 200–400 MHz wavelet, and local velocity variation limits conversion from two-way time to depth.",
+                "[Waveform Signature]-[Signal Complexity]": "The event may comprise a principal reflection accompanied by subordinate oscillations or irregular tails, producing a more complex signature than a single isolated pulse. The 200–400 MHz wavelet governs the visible oscillation pattern; scattering can add overlapping returns, and attenuation may suppress later components."
+            }
+        },
+        {
+            "class_name": "normal",
+            "paired_class": "loose",
+            "distinguishing_view": "[Reflection Continuity]-[Signal Coherence]",
+            "confusion_analysis": "The original area's visible pavement-base contrast transfers most reliably as coherent banding, while aggregate variability can create apparent anomalies. Normal should retain broadly continuous layer reflections; loose material should cause more persistent local disruption and scattering.",
+            "intervention_effect_reasoning": "Replacing only the signal-coherence cue with the loose-class cue weakens separability when pavement reflections appear interrupted or mottled rather than broadly continuous. The physical failure boundary is reached when local discontinuities persist enough that coherence no longer distinguishes the background pattern. All other nine views and new-area EM conditions remain fixed.",
+            "substituted_view_text": "Reflections may appear interrupted or mottled against otherwise more continuous pavement bands. If the bands lack broad lateral continuity, this coherence cue alone may not separate a comparatively uniform background from a locally disrupted pattern.",
+            "intervened_views": {
+                "global": "The expected B-scan is dominated by broadly subhorizontal pavement and subsurface reflections, with modest local scattering rather than a persistent isolated diffraction; heterogeneous aggregate may add speckle and short disruptions. Across 200–400 MHz, plausible velocities of 0.06–0.15 m/ns make curvature and time-to-depth interpretation material-dependent, while stronger attenuation at higher frequency or in wetter, finer zones may reduce late-time visibility within the 97 ns record.",
+                "[Geometric Form]-[Dominant Shape]": "The dominant pattern is expected to be near-horizontal bands with occasional shallow-curving or compact diffraction shapes, rather than a repeated isolated arc. Curvature can vary with local velocity across the plausible 0.06–0.15 m/ns range, while 200–400 MHz bandwidth and heterogeneous aggregate scattering shape how sharply each form is resolved.",
+                "[Structural Context]-[Interaction Type]": "Broad subhorizontal reflections may stack in an orderly sequence, with localized bends, truncations, or short breaks where pavement or base interfaces change. Aggregate variation and repairs can create irregular contacts; these appear as local departures from otherwise aligned bands, without requiring a discrete reflector.",
+                "[Signal Amplitude]-[Reflection Strength]": "Reflection strength should vary with dielectric contrast: coherent pavement or base interfaces may produce brighter bands, while weak contrasts yield subdued responses. Local amplitude patches may accompany aggregate variability; their appearance can differ between 200 and 400 MHz, but amplitude alone does not establish a material boundary.",
+                "[Spatial Scale]-[Feature Footprint]": "The principal bands are expected to extend laterally across substantial portions of a scan, with local departures occupying shorter spans. The 200–400 MHz bandwidth and 0.06–0.15 m/ns velocity range affect apparent sharpness and curvature, while aggregate heterogeneity may produce small, spatially scattered responses.",
+                "[Reflection Continuity]-[Signal Coherence]": "Reflections may appear interrupted or mottled against otherwise more continuous pavement bands. If the bands lack broad lateral continuity, this coherence cue alone may not separate a comparatively uniform background from a locally disrupted pattern.",
+                "[Physical Origin]-[Anomaly Source]": "Plausible sources of localized reflections include changes in pavement or base composition, aggregate inclusions, and boundaries associated with repairs or utility backfill. Such contrasts may appear as compact bright responses or short band offsets amid broader layer reflections; heterogeneous urban materials can make their shapes less distinctive.",
+                "[Image Texture]-[Pattern Uniformity]": "The image may combine smooth, regularly spaced bands with localized granular speckle from variable aggregate and backfill. Texture can become less uniform near repairs or heterogeneous zones, while stronger scattering there may obscure the visual distinction between coherent layers and small-scale responses.",
+                "[Dimensionality]-[Feature Expression]": "The background is expected to express mainly as laterally extended, sheet-like bands, with occasional compact or short-lived responses superimposed. Aggregate inclusions and repair boundaries can give these responses limited lateral extent; velocity variation may alter apparent arc curvature without changing the fundamentally banded expression.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "Pavement, base, and subgrade contacts may appear as stacked subhorizontal bands where dielectric contrasts are sufficient. Thin or closely spaced interfaces can merge into a broader composite reflection, while thickness changes and repairs may cause local band bending, convergence, or interruption.",
+                "[Waveform Signature]-[Signal Complexity]": "The recorded pattern may combine simple, coherent band responses with locally more intricate oscillatory or speckled signatures where aggregate variability and backfill increase scattering. At 200–400 MHz, overlapping reflections from nearby interfaces can complicate individual wavelets; stronger attenuation in wetter or finer zones may leave fewer distinct late-time events."
+            }
+        },
+        {
+            "class_name": "pipeline",
+            "paired_class": "crack",
+            "distinguishing_view": "[Dimensionality]-[Feature Expression]",
+            "confusion_analysis": "At the original area's lower frequency, a pipeline-related return and a crack may both be blurred into localized disturbances against pavement reflections. A pipeline is more likely to express a laterally extended or repeated feature, while a crack is typically narrow and localized.",
+            "intervention_effect_reasoning": "Replacing only the dimensionality/feature-expression cue with the crack-class cue weakens separability when an extended response is expressed as a concentrated reflector rather than a sustained band or repeated aligned returns. The physical failure boundary is reached when feature expression is not spatially sustained enough to distinguish it from a concentrated disturbance. All other nine views and new-area EM conditions remain fixed.",
+            "substituted_view_text": "The response may appear as a concentrated reflector or diffraction rather than a sustained band or repeated aligned returns. If its expression is concentrated, this view alone may not establish whether the underlying disturbance is extended.",
+            "intervened_views": {
+                "global": "In this paved-road setting, plausible layer reflections may appear as subhorizontal bands, while material variability can add clutter; neither pattern is confirmed without the B-scan. Velocities of roughly 0.06–0.15 m/ns make arrival timing and reflector position uncertain, and the 200–400 MHz bandwidth, frequency-dependent attenuation, and 97 ns recording window constrain visibility rather than guarantee investigation depth.",
+                "[Geometric Form]-[Dominant Shape]": "The available calibration does not establish a particular event outline; if a localized reflector is present, its apparent form depends on bandwidth, wavelet, and overlap with surrounding returns. Velocity variation across the plausible 0.06–0.15 m/ns range can alter diffraction curvature, while attenuation and aggregate-related clutter may obscure the outline.",
+                "[Structural Context]-[Interaction Type]": "A localized response, if present, could coincide with a break or change in otherwise coherent pavement-to-base or base-to-subgrade banding, but that relationship requires image evidence. Repairs and heterogeneous fill may interrupt those interfaces; frequency-dependent attenuation can weaken deeper context, and local velocity variation complicates alignment by travel time.",
+                "[Signal Amplitude]-[Reflection Strength]": "Return amplitude cannot be ranked against neighboring signal without the B-scan and consistent gain information. Dielectric contrast and incidence affect reflection strength; at 200–400 MHz, attenuation may suppress energy with time, especially in wetter or finer material, while gain can raise late-time noise and clutter along with signal.",
+                "[Spatial Scale]-[Feature Footprint]": "The metadata alone cannot establish lateral extent or apparent width. The 200–400 MHz bandwidth gives a broad nominal quarter-wavelength vertical-resolution range of about 0.04–0.19 m, while lateral resolution also depends on antenna footprint, depth, and processing; velocity uncertainty and clutter further limit scale interpretation.",
+                "[Reflection Continuity]-[Signal Coherence]": "Continuity should be judged from trace-to-trace persistence and phase consistency in the B-scan, neither of which is supplied here. Engineered interfaces may form coherent bands, whereas aggregate variability, repairs, and utility backfill can disrupt them; attenuation and local velocity changes may reduce coherence with increasing travel time.",
+                "[Physical Origin]-[Anomaly Source]": "A reflection alone would not uniquely identify its physical source: dielectric boundaries, material changes, embedded objects, and processing effects can produce overlapping responses. In this area, variable pavement and fill, uncertain velocity, 200–400 MHz frequency-dependent attenuation, and potentially moderate-to-high local clutter all limit interpretation without corroborating image context.",
+                "[Image Texture]-[Pattern Uniformity]": "Background texture cannot be inferred from survey metadata; it may be comparatively coherent in uniform pavement or more speckled where aggregate grading, repairs, or fill vary. Such variability can increase clutter, while higher-frequency energy may attenuate more rapidly, making texture and signal-to-noise ratio change with travel time.",
+                "[Dimensionality]-[Feature Expression]": "The response may appear as a concentrated reflector or diffraction rather than a sustained band or repeated aligned returns. If its expression is concentrated, this view alone may not establish whether the underlying disturbance is extended.",
+                "[Stratigraphic Relationship]-[Layer Interaction]": "Timing alone does not establish whether a response lies within a layer or intersects an interface; that requires visible alignment in the B-scan and reliable reference boundaries. Pavement layers may produce subhorizontal bands, but thickness changes and repairs can disrupt them, and the 0.06–0.15 m/ns velocity range makes time-to-depth conversion uncertain.",
+                "[Waveform Signature]-[Signal Complexity]": "Trace-level phase, lobe sequence, and trailing energy cannot be specified without waveform data; antenna and processing conventions also affect displayed polarity. The 200–400 MHz bandwidth shapes the wavelet, while frequency-dependent attenuation, uncertain velocity, and aggregate-related clutter can merge arrivals or complicate their recorded appearance."
+            }
+        }
+    ]
+}
