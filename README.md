@@ -1,6 +1,6 @@
 ﻿# Physics-Informed Knowledge-Guided Cross-Area Subsurface Diagnosis
 
-This is the repository for "`<i>`Physics-Informed Knowledge-Guided Cross-Area Subsurface Diagnosis`</i>`" submission, which provides the implementation and prototype system.
+This is the repository for "<i>Physics-Informed Knowledge-Guided Cross-Area Subsurface Diagnosis</i>" submission, which provides the implementation and prototype system.
 
 Ground-penetrating radar (GPR) enables noninvasive inspection of urban road foundations and buried utility infrastructure. However, GPR B-scan imaging patterns do not depend solely on the buried target, but rather arise from electromagnetic waves interacting with both the target and local subsurface conditions, such as soil composition and water content. Variations in these physical properties alter wave velocity, attenuation, and scattering across areas, causing a diagnostic classifier trained in an original area to lose reliability when deployed in a new area.
 
@@ -15,7 +15,7 @@ Instead of repeatedly collecting and annotating GPR B-scans in every new area, w
 The repository contains three connected parts:
 
 - **Implementation:** End-to-end code for automated physics-informed knowledge generation (`PKG`), iterative state refinement (`ISR`), causal transformation alignment (`CTA`), and baseline evaluations.
-- **Real-World & Simulated Benchmarks:** Prepared `GPR-SD` and `GPR-Road` real-world datasets plus four `gprMax` FDTD simulated areas (`A1`–`A4`) and simulation reproduction scripts (`gprmax_repro/`). External real-world benchmarks `GPR-SAM` and `GPR-IRSUV` can be obtained from their original sources at [Res-SAM (Zenodo)](https://doi.org/10.5281/zenodo.17615326) and [GPR-IRSUV (Mendeley Data)](https://data.mendeley.com/datasets/ww7fd9t325/1), respectively.
+- **Real-World & Simulated Benchmarks:** Prepared `GPR-SD` and `GPR-Road` real-world datasets plus four `gprMax` FDTD simulated areas (`A1`–`A4`). External real-world benchmarks `GPR-SAM` and `GPR-IRSUV` can be obtained from their original sources at [Res-SAM (Zenodo)](https://doi.org/10.5281/zenodo.17615326) and [GPR-IRSUV (Mendeley Data)](https://data.mendeley.com/datasets/ww7fd9t325/1), respectively.
 - **Interactive Prototype System:** The **Cross-Area GPR Subsurface Diagnosis** system featuring an interactive **Overview** dashboard (adapted architecture inspection and attention-map comparison) synced with an end-to-end **Diagnosis Workspace** (`Semantic Generation`, `Model Training`, and `Testing & Comparison`).
 
 ## Repository Structure
